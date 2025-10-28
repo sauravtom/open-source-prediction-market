@@ -1,0 +1,14 @@
+[package]
+name = "prediction_market"
+version = "1.0.0"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "aptos-node-v1.8.0"
+subdir = "aptos-move/framework/aptos-framework"
+
+[addresses]
+prediction_market = "f533d14547c4c9d613cc456b87a847bfd914e666b83f1b3bb6d0baca94c30505"
+
+[dev-addresses]
+prediction_market = "0xf533d14547c4c9d613cc456b87a847bfd914e666b83f1b3bb6d0baca94c30505"
